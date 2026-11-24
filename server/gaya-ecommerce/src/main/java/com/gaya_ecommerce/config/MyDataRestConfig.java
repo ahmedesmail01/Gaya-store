@@ -29,7 +29,7 @@ public class MyDataRestConfig implements RepositoryRestConfigurer {
             CorsRegistry cors) {
 
         HttpMethod[] disabledMethods = {
-                HttpMethod.PUT,
+                    HttpMethod.PUT,
                 HttpMethod.POST,
                 HttpMethod.DELETE
         };
