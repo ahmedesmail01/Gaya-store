@@ -17,7 +17,7 @@ public class CheckoutController {
         this.checkoutService = checkoutService;
     }
 
-    @PostMapping("/purshase")
+    @PostMapping("/purchase")
     PurshaseResponse placeOrder(@Valid @RequestBody Purshase purshase){
         return checkoutService.placeOrder(purshase);
     }
